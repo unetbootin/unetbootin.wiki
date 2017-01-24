@@ -1,7 +1,5 @@
 # Building a Dynamically Linked Version
 
-# 
-
 Dynamically linked builds are most useful for packaging into Linux distributions. If you are attempting to build a  standalone version for deployment on Windows, go to the statically linked section. If you are attempting to build a standalone version for deployment on Mac OS X, go to the Mac OS X section.
 
 ## Prerequisites
