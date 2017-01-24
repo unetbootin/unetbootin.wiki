@@ -4,7 +4,7 @@ This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
 
 [LiveUSB Creation Guide](guide)   
 [USB Drive and Hard Disk install modes](installmodes)   
-[UNetbootin Translations](https://sourceforge.net/p/unetbootin/wiki/translations) (_publicly editable_)   
+[UNetbootin Translations](translations)
 [How UNetbootin Works](howitworks)   
 [List of distributions for which UNetbootin has built-in support (can be selected, automatically downloaded and installed)](builtin-distributions)   
 [List of all distributions known to work with UNetbootin (can be manually downloaded and specified for installation)](https://sourceforge.net/p/unetbootin/wiki/supported-distributions) (_publicly editable_)   
