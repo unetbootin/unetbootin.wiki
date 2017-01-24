@@ -14,7 +14,7 @@ This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
 
 ## Links for Users
 
-[UNetbootin Homepage](http://unetbootin.sourceforge.net/)   
+[UNetbootin Homepage](http://unetbootin.github.io/)   
 [Latest Windows Version of UNetbootin](http://unetbootin.sourceforge.net/unetbootin-windows-latest.exe)   
 [Latest Linux Version of UNetbootin](http://unetbootin.sourceforge.net/unetbootin-linux-latest)   
 [Latest Mac OS X Version of UNetbootin](http://unetbootin.sourceforge.net/unetbootin-mac-latest.zip)   
@@ -35,15 +35,15 @@ This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
 [Building a Custom UNetbootin Version](buildcustomversion)   
 [Compiling Qt Projects with Microsoft Visual C++](msvc)   
 [Building a UNetbootin Plugin](createplugin)   
-[List of Custom UNetbootin Versions and Plugins](https://sourceforge.net/p/unetbootin/wiki/listcustomversion) (_publicly editable_)   
-[Contributed Documentation for Developers](https://sourceforge.net/p/unetbootin/wiki/devdocs) (_publicly editable_) 
+[List of Custom UNetbootin Versions and Plugins](listcustomversion)    
+[Contributed Documentation for Developers](devdocs)    
 
 ## Links for Developers
 
-[UNetbootin Github Page](https://github.com/unetbootin/unetbootin)
-[UNetbootin Launchpad Project Page](http://launchpad.net/unetbootin)
-[UNetbootin Bug Tracker](https://github.com/unetbootin/unetbootin/issues)
+[UNetbootin Github Page](https://github.com/unetbootin/unetbootin)    
+[UNetbootin Launchpad Project Page](http://launchpad.net/unetbootin)    
+[UNetbootin Bug Tracker](https://github.com/unetbootin/unetbootin/issues)    
 [UNetbootin Sourceforge Project Page (old)](http://sourceforge.net/projects/unetbootin)   
 [UNetbootin Bug Tracker (old)](http://bugs.launchpad.net/unetbootin)   
-[Latest Source Release of UNetbootin](http://unetbootin.github.io/unetbootin-source-latest.zip) 
-[Contributed Links for Developers](https://sourceforge.net/p/unetbootin/wiki/devlinks) (_publicly editable_) 
+[Latest Source Release of UNetbootin](http://unetbootin.github.io/unetbootin-source-latest.zip)   
+[Contributed Links for Developers](devlinks)    
