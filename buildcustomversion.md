@@ -447,4 +447,4 @@ Now, you're ready to compile and distribute your custom version of UNetbootin. S
 # See Also
 
 [Building a UNetbootin Plugin](createplugin)   
-[List of Custom UNetbootin Versions and Plugins](listcustomversion) (_publicly editable_) 
+[List of Custom UNetbootin Versions and Plugins](listcustomversion)    
