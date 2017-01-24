@@ -10,7 +10,7 @@ This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
 [List of all distributions known to work with UNetbootin (can be manually downloaded and specified for installation)](supported-distributions)    
 [Command Line Options for UNetbootin](commands)   
 [Using a UNetbootin Plugin](useplugin)   
-[Contributed Documentation for Users](https://sourceforge.net/p/unetbootin/wiki/userdocs) (_publicly editable_) 
+[Contributed Documentation for Users](userdocs)
 
 ## Links for Users
 
