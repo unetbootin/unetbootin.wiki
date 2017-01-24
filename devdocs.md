@@ -1,7 +1,7 @@
 ## Contributed Documentation for Developers
 
 Add information that would be useful additions to the [UNetbootin Wiki](Home) here.   
-This is NOT a [support forum](http://ubuntuforums.org/showthread.php?t=811397) or a [bug tracker](http://bugs.launchpad.net/unetbootin). 
+This is NOT a [bug tracker](https://github.com/unetbootin/unetbootin/issues). 
 
 [Compiling UNetbootin](compile)   
 [Building a Custom UNetbootin Version](buildcustomversion)   
