@@ -24,7 +24,7 @@ This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
 [openSUSE .rpm Packages](http://software.opensuse.org/search?baseproject=ALL&p=1&q=unetbootin)   
 [UNetbootin Downloads](http://sourceforge.net/project/showfiles.php?group_id=222386)   
 [UNetbootin Forum](http://www.boot-land.net/forums/index.php?showforum=79)   
-[Contributed Links for Users](https://sourceforge.net/p/unetbootin/wiki/userlinks) (_publicly editable_) 
+[Contributed Links for Users](userlinks)    
 
 ## Documentation for Developers
 
