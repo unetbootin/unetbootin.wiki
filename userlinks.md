@@ -5,9 +5,9 @@ This is NOT a [bug tracker](https://github.com/unetbootin/unetbootin/issues).
 
 [LiveUSB Creation Guide](guide)   
 [Using a UNetbootin Plugin](useplugin)   
-[UNetbootin Translations](translations) (_publicly editable_)   
+[UNetbootin Translations](translations)    
 [List of distributions for which UNetbootin has built-in support (can be selected, automatically downloaded and installed)](builtin-distributions)   
-[List of all distributions known to work with UNetbootin (can be manually downloaded and specified for installation)](supported-distributions) (_publicly editable_) 
+[List of all distributions known to work with UNetbootin (can be manually downloaded and specified for installation)](supported-distributions)    
 
 ## Articles
 
@@ -32,4 +32,4 @@ This is NOT a [bug tracker](https://github.com/unetbootin/unetbootin/issues).
 
 # See Also
 
-[Contributed Documentation for Developers](devdocs) (_publicly editable_) 
+[Contributed Documentation for Developers](devdocs)    
