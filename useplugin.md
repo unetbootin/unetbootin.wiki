@@ -20,4 +20,4 @@ If this procedure works with the [standard plugin example](http://unetbootin.wik
 
 [Building a UNetbootin Plugin](createplugin)   
 [Building a Custom UNetbootin Version](buildcustomversion)   
-[List of Custom UNetbootin Versions and Plugins](listcustomversion) (_publicly editable_) 
+[List of Custom UNetbootin Versions and Plugins](listcustomversion)
