@@ -1,4 +1,4 @@
-This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/)
+This wiki contains documentation for [UNetbootin](http://unetbootin.github.io/). [Search this Wiki](https://github.com/unetbootin/unetbootin/search?utf8=%E2%9C%93&q=&type=Wikis)
 
 ## Documentation for Users
 
