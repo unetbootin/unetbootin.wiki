@@ -20,10 +20,9 @@ Multiple commands should be specified one after another, like:
     
 
 
-If you are on Mac OS X, then replace `unetbootin` in the command with `/Volumes/UNetbootin/unetbootin.app/Contents/MacOS/unetbootin`
+If you are on macOS, then replace `unetbootin` in the command with `/Volumes/UNetbootin/unetbootin.app/Contents/MacOS/unetbootin` (ensure that you have double-clicked the `.dmg` file to mount it first)
 
-
-
+If you are on Windows, then replace `unetbootin` in the command with `c:\users\geza\downloads\unetbootin-windows-647.exe` (replacing it with the path to wherever the executable you downloaded is)
 
 # List of Commands
 
