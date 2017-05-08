@@ -1,6 +1,6 @@
 # UNetbootin Command Line Options
 
-Commands can optionally be used to pre-specify options, and/or automate installations with UNetbootin. These are primarily of usage to people **writing scripts that invoke unetbootin** or people creating custom version of UNetbootin for deployment (see [Bundling together a script, a disk image, and UNetbootin into a single executable](commands#BundlingtogetherascriptadiskimageandUNetbootinintoasingleexecutable)); average users can just use the GUI instead. 
+Commands can optionally be used to pre-specify options, and/or automate installations with UNetbootin.
 
 The general format of each command is: unetbootin option="value" 
 
