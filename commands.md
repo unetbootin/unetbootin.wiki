@@ -157,6 +157,10 @@ Specifies the target device to install to. This option must be specified **after
 
 _Possible values:_ varies depending on OS: _on Linux:_ `/dev/sdc1`, `/dev/sdb` _on Windows:_ `D:\`, `E:\`, `F:\` , _on macOS:_ `/dev/disk2s1`. If you do not know the appropriate letter for your target drive, you can use `diskutil list` (macOS) or `mount` or `fdisk -l` (linux)
 
+_Example (Windows):_
+
+    c:\users\geza\downloads\unetbootin-windows-647.exe installtype=USB targetdrive=D:\
+
 _Example (Linux):_
     
     unetbootin installtype=USB targetdrive=/dev/sdc1
@@ -164,10 +168,6 @@ _Example (Linux):_
 _Example (macOS):_
     
     /Volumes/UNetbootin/unetbootin.app/Contents/MacOS/unetbootin installtype=USB targetdrive=/dev/disk2s1
-
-_Example (Windows):_
-
-    c:\users\geza\downloads\unetbootin-windows-647.exe installtype=USB targetdrive=D:\
 
 ### nocustom
 
