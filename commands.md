@@ -165,6 +165,12 @@ _Example (macOS):_
     
     /Volumes/UNetbootin/unetbootin.app/Contents/MacOS/unetbootin installtype=USB targetdrive=/dev/disk2s1
 
+_Example (Windows):_
+
+    c:\users\geza\downloads\unetbootin-windows-647.exe installtype=USB targetdrive=D:\
+
+If you do not know the appropriate letter for your target drive, you can use `diskutil list` (macOS) or `mount` or `fdisk -l` (linux)
+
 ### nocustom
 
 This option is no longer available after version 480, as the custom options aren't shown by default; see showcustom. 
