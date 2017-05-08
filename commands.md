@@ -155,12 +155,15 @@ _Examples:_
 
 Specifies the target device to install to. This option must be specified **after** installtype if you specified installtype as well. 
 
-_Possible values:_ varies depending on OS: _on Linux:_ /dev/sdc1, /dev/sdb _on Windows:_ D:\, E:\, F:\ 
+_Possible values:_ varies depending on OS: _on Linux:_ /dev/sdc1, /dev/sdb _on Windows:_ D:\, E:\, F:\ , _on macOS:_ /dev/disk2s1
 
-_Examples:_
+_Example (Linux):_
     
     unetbootin installtype=USB targetdrive=/dev/sdc1
+
+_Example (macOS):_
     
+    /Volumes/UNetbootin/unetbootin.app/Contents/MacOS/unetbootin installtype=USB targetdrive=/dev/disk2s1
 
 ### nocustom
 
