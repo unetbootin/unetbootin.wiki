@@ -123,9 +123,9 @@ For more information see [Compiling Qt Projects with Microsoft Visual C++](msvc)
 
 Download and install XCode, and install the XCode Command Line Tools from there.
 
-Next download qt4.8.7-mac-x86.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.8.7-mac-x86.tar.xz>
+Next download qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
 
-Extract qt4.8.7-mac-x86.tar.xz using The Unarchiver, to get the directory qt4-mac. Then move the qt4-mac folder into the src/unetbootin directory (same one containing unetbootin.pro)
+Extract qt4.6.4-mac-snowleopard.tar.xz using The Unarchiver, to get the directory qt4-mac. Then move the qt4-mac folder into the src/unetbootin directory (same one containing unetbootin.pro)
 
 Then go to the src/unetbootin directory and run ./build-mac 
 
