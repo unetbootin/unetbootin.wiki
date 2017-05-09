@@ -105,7 +105,7 @@ To reduce file size, compress the executable using upx ( <http://upx.sourceforge
 
 You can also use Microsoft Visual C++ 2005 as your compiler to reduce executable size for Windows. In that case, download and use: 
 
-qt4.5.1-static-msvc2005-release-minimal.7z <http://gkovacs.xvm.mit.edu/qt4.5.1-static-msvc2005-release-minimal.7z>
+qt4.5-msvc2005.7z <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.5-msvc2005.7z>
 
 To build, extract the file to C:\Qt\qt4-msvc2005, cd to the unetbootin source directory, open the Visual Studio 2005 command line and enter the following commands: 
     
