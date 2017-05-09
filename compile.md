@@ -56,9 +56,9 @@ g++
 
 These instructions use pre-compiled versions of static Qt4 for Windows and Linux. If you'd like to build statically linked versions of Qt4 yourself, use the manual instructions instead. 
 
-1\. Go to <http://launchpad.net/unetbootin/+download> and download these files: 
+1\. Go to <https://launchpad.net/unetbootin/+milestone/trunk> and download these files: 
 
-For Mac OS X: qt4.8.7-mac-x86.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.8.7-mac-x86.tar.xz>
+For Mac OS X: qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
 
 For Windows: qt4-win.7z <http://launchpad.net/unetbootin/trunk/trunk/+download/qt4-win.7z>
 
