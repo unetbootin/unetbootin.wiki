@@ -49,7 +49,7 @@ I build on Fedora 10 and Ubuntu 8.04 with g++ and mingw32, though it should work
 
 Latest source zip package at <http://unetbootin.sourceforge.net/unetbootin-source-latest.zip>   
 libqt4-dev   
-mingw32 (Fedora users see <http://www.annexia.org/tmp/mingw/> for RPM packages)   
+mingw32   
 g++ 
 
 ## Instructions (Simple)
