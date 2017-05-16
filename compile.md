@@ -58,7 +58,7 @@ These instructions use pre-compiled versions of static Qt4 for Windows and Linux
 
 1\. Go to <https://launchpad.net/unetbootin/+milestone/trunk> and download these files: 
 
-For Mac OS X: qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
+For Mac OS X: qt4.8.7-mac-x86.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.8.7-mac-x86.tar.xz>  or qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
 
 For Windows: qt4-win.7z <http://launchpad.net/unetbootin/trunk/trunk/+download/qt4-win.7z>
 
@@ -123,7 +123,7 @@ For more information see [Compiling Qt Projects with Microsoft Visual C++](msvc)
 
 Download and install XCode, and install the XCode Command Line Tools from there.
 
-Next download qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
+Next download qt4.8.7-mac-x86.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.8.7-mac-x86.tar.xz> or qt4.6.4-mac-snowleopard.tar.xz <https://launchpad.net/unetbootin/trunk/trunk/+download/qt4.6.4-mac-snowleopard.tar.xz>
 
 Extract qt4.6.4-mac-snowleopard.tar.xz using The Unarchiver, to get the directory qt4-mac. Then move the qt4-mac folder into the src/unetbootin directory (same one containing unetbootin.pro)
 
