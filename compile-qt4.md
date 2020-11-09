@@ -1,3 +1,5 @@
+This is info for compiling the Qt4 based version (versions prior to release 700). For Qt5, see [[compile]].
+
 # Building a Dynamically Linked Version
 
 Dynamically linked builds are most useful for packaging into Linux distributions. If you are attempting to build a  standalone version for deployment on Windows, go to the statically linked section. If you are attempting to build a standalone version for deployment on Mac OS X, go to the Mac OS X section.
