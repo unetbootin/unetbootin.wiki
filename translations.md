@@ -1,6 +1,6 @@
 # UNetbootin Translations
 
-We have moved to Transifex for translations, we are no longer using Launchpad. See https://www.transifex.com/gkovacs/unetbootin-website/dashboard/ to translate the website, and https://www.transifex.com/gkovacs/unetbootin/dashboard/ to translate UNetbootin itself.
+We have moved to Transifex for translations. See https://www.transifex.com/gkovacs/unetbootin-website/dashboard/ to translate the website, and https://www.transifex.com/gkovacs/unetbootin/dashboard/ to translate UNetbootin itself.
 
 ## Translation Statuses
 
