@@ -16,7 +16,7 @@ Please go to the [Transifex translation page](https://www.transifex.com/gkovacs/
 
 ## Testing your translation
 
-First you will need the lconvert, lupdate, and lrelease utilities. These are part of the Qt development tools; if running Ubuntu, they can be found in the libqt4-dev and qt4-dev-tools package, and if running Windows, you can download them from the [Nokia Qt Download Page](http://qt.nokia.com/downloads/downloads#lgpl). 
+First you will need the lconvert, lupdate, and lrelease utilities. These are part of the Qt development tools; if running Ubuntu, they can be found in the libqt4-dev and qt4-dev-tools package, and if running Windows, you can download them from the [Qt Download Page](https://www.qt.io/download-qt-installer). 
 
 If you have a .po (gettext format) translation file to test (the format you can download from Launchpad), then first convert it to the Qt Linguist .ts format using lconvert (substitute es with the language code for your language): 
     
