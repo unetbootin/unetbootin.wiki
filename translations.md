@@ -1,8 +1,10 @@
 # UNetbootin Translations
 
+We have moved to Transifex for translations. See https://www.transifex.com/gkovacs/unetbootin-website/dashboard/ to translate the website, and https://www.transifex.com/gkovacs/unetbootin/dashboard/ to translate UNetbootin itself.
+
 ## Translation Statuses
 
-Translation statuses for languages are listed at the [Translations Page](http://translations.launchpad.net/unetbootin/trunk/+pots/unetbootin)
+Translation statuses for languages are listed at the [Translations Page](https://www.transifex.com/gkovacs/unetbootin/dashboard/)
 
 ## Setting the language UNetbootin will be displayed in
 
@@ -10,9 +12,7 @@ If the translation you are using has already been included into UNetbootin, it s
 
 ## Translating UNetbootin
 
-Please go to the [Launchpad translation page](http://translations.launchpad.net/unetbootin/trunk/+pots/unetbootin) and you can begin contributing translations. If you are new to Launchpad, you will first have to join the corresponding [Ubuntu Translators](http://translations.launchpad.net/+groups/ubuntu-translators) group for the language you intend to translate. 
-
-For information on using the Launchpad Translations system, see the [translations help page](https://help.launchpad.net/Translations). 
+Please go to the [Transifex translation page](https://www.transifex.com/gkovacs/unetbootin/dashboard/) and you can begin contributing translations.
 
 ## Testing your translation
 
@@ -36,4 +36,4 @@ Now, place the unetbootin_es.qm file into the same directory as the unetbootin e
     ./unetbootin lang=es
     
 
-While this test method allows you to test your translation without needing to compile UNetbootin (you can use a precompiled binary, simply ensure that the .qm file is in the same directory), if you would instead like to compile support for your language into the binary simply reference the .qm file for your language in unetbootin.qrc, and follow the [compile instructions](http://sourceforge.net/apps/trac/unetbootin/wiki/compile). 
+While this test method allows you to test your translation without needing to compile UNetbootin (you can use a precompiled binary, simply ensure that the .qm file is in the same directory), if you would instead like to compile support for your language into the binary simply reference the .qm file for your language in unetbootin.qrc, and follow the [compile instructions](https://github.com/unetbootin/unetbootin/wiki/compile). 
